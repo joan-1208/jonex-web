@@ -31,3 +31,31 @@ Iniciar el diseño visual de la página usando CSS.
 ### Commits realizados
 - Organiza estructura inicial del proyecto Jonex Web.
 - Conecta archivos CSS y JavaScript al HTML.
+
+## Día 2
+
+### Fecha
+19 de junio de 2026
+
+### Objetivo del día
+Mejorar la estructura HTML del proyecto Jonex Web para que el código sea más claro, ordenado y profesional.
+
+### Tareas planeadas
+- Revisar la estructura del archivo index.html.
+- Mejorar las etiquetas semánticas.
+- Agregar clases para preparar el diseño con CSS.
+- Mejorar el formulario de contacto.
+- Probar los cambios con Live Server.
+- Guardar los avances con Git.
+
+### Qué aprendí
+Pendiente.
+
+### Dificultades encontradas
+Pendiente.
+
+### Próxima acción
+Revisar y mejorar el archivo index.html.
+
+### Commit realizado
+Pendiente.
