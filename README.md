@@ -25,4 +25,4 @@ En desarrollo.
 ## Autor
 
 Joan David
-Analista de Desarrollo de Software - SENA
+Analista de Desarrollo de Software
