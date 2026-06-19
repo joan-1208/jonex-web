@@ -12,7 +12,7 @@
     <header>
         <h1>Jonex Soluciones Integrales</h1>
 
-        <nav>
+        <nav aria-label="Menú principal">
             <a href="#inicio">Inicio</a>
             <a href="#nosotros">Quiénes somos</a>
             <a href="#servicios">Servicios</a>
@@ -28,7 +28,7 @@
                 En Jonex Soluciones Integrales ayudamos a emprendedores, negocios y empresas
                 a mejorar sus procesos mediante tecnología, desarrollo web y herramientas digitales.
             </p>
-            <a href="#contacto">Solicitar información</a>
+            <a class="boton-principal" href="#contacto">Solicitar información</a>
         </section>
 
         <section id="nosotros">
@@ -63,15 +63,15 @@
             <h2>Contacto</h2>
             <p>¿Quieres una solución digital para tu negocio? Contáctanos.</p>
 
-            <form>
+            <form id="formulario-contacto">
                 <label for="nombre">Nombre</label>
-                <input type="text" id="nombre" name="nombre">
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
 
                 <label for="correo">Correo electrónico</label>
-                <input type="email" id="correo" name="correo">
+                <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
 
                 <label for="mensaje">Mensaje</label>
-                <textarea id="mensaje" name="mensaje"></textarea>
+                <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos qué solución necesitas" required></textarea>
 
                 <button type="submit">Enviar mensaje</button>
             </form>
