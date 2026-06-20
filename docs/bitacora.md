@@ -49,13 +49,15 @@ Mejorar la estructura HTML del proyecto Jonex Web para que el código sea más c
 - Guardar los avances con Git.
 
 ### Qué aprendí
-Pendiente.
+Aprendí a mejorar la estructura HTML del proyecto, agregar clases para preparar estilos con CSS y mejorar un formulario usando campos como teléfono, lista desplegable y validaciones básicas con required.
 
 ### Dificultades encontradas
-Pendiente.
+Tuve algunos errores al escribir etiquetas HTML, como olvidar cerrar un input, escribir mal una etiqueta option y dejar espacios innecesarios en valores del formulario. Los corregí revisando el código paso a paso.
 
 ### Próxima acción
-Revisar y mejorar el archivo index.html.
+Iniciar el diseño visual de la página usando CSS.
 
-### Commit realizado
-Pendiente.
+### Commits realizados
+- Inicia bitacora del dia 2.
+- Agrega clases para preparar estilos CSS.
+- Mejora formulario de contacto.
