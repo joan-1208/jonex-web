@@ -61,3 +61,37 @@ Iniciar el diseño visual de la página usando CSS.
 - Inicia bitacora del dia 2.
 - Agrega clases para preparar estilos CSS.
 - Mejora formulario de contacto.
+
+## Día 3
+
+### Fecha
+22 de junio de 2026
+
+### Objetivo del día
+Mejorar los textos principales de la página Jonex Web para que el contenido sea más claro, profesional y adecuado para la marca Jonex Soluciones Integrales.
+
+### Tareas realizadas
+- Revisé el contenido de la sección de inicio.
+- Revisé la sección Quiénes somos.
+- Mejoré la presentación de Jonex Soluciones Integrales.
+- Revisé la descripción de los servicios principales.
+- Revisé el texto de la sección de contacto.
+- Creé el archivo resumen-retome-ia.md como documento de apoyo para continuar el proyecto si se pierde el historial de la IA.
+- Actualicé el estado del proyecto para poder continuar con el Día 4.
+
+### Qué aprendí
+Aprendí que los textos de una página web deben explicar de forma clara qué hace la empresa, a quién ayuda y qué servicios ofrece. También aprendí la importancia de tener un documento de apoyo para retomar el proyecto sin perder tiempo cuando se borra el historial de la IA.
+
+### Dificultades encontradas
+La principal dificultad fue organizar los textos para que se vieran profesionales, pero que al mismo tiempo fueran fáciles de entender para los clientes.
+
+### Próxima acción
+Revisar y registrar formalmente la mejora del formulario de contacto, ya que el formulario tiene campos como nombre, correo, teléfono, servicio de interés y mensaje.
+
+### Commits realizados
+- Actualiza contenido profesional.
+
+### Inglés técnico
+- Palabras aprendidas: content, section, service, contact, business, customer, message.
+- Frase del día: I updated the professional content of the Jonex Web project.
+- Traducción: Actualicé el contenido profesional del proyecto Jonex Web.
