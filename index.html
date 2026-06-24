@@ -35,8 +35,8 @@
             <h2>Quiénes somos</h2>
             <p>
                 Jonex Soluciones Integrales es un emprendimiento enfocado en ofrecer soluciones tecnológicas
-        para emprendedores, negocios y empresas que desean mejorar su presencia digital,
-        organizar sus procesos y aprovechar mejor la tecnología.
+                para emprendedores, negocios y empresas que desean mejorar su presencia digital,
+                organizar sus procesos y aprovechar mejor la tecnología.
             </p>
         </section>
 
@@ -65,13 +65,13 @@
 
             <form id="formulario-contacto" class="formulario-contacto">
                 <label for="nombre">Nombre</label>
-                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" autocomplete="name" required>
 
                 <label for="correo">Correo electrónico</label>
                 <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
 
                 <label for="telefono">Teléfono</label>
-                <input type="tel" id="telefono" name="telefono" placeholder="Ej: 3001234567">
+                <input type="tel" id="telefono" name="telefono" placeholder="Ej: 3001234567" autocomplete="tel" required>
 
                 <label for="servicio">Servicio de interés</label>
                 <select id="servicio" name="servicio" required>
@@ -83,7 +83,7 @@
                 </select>
 
                 <label for="mensaje">Mensaje</label>
-                <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos qué solución necesitas" required></textarea>
+                <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos qué solución necesitas" minlength="10" required></textarea>
 
                 <button type="submit">Enviar mensaje</button>
             </form>

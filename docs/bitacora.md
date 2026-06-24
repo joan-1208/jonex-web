@@ -95,3 +95,37 @@ Revisar y registrar formalmente la mejora del formulario de contacto, ya que el 
 - Palabras aprendidas: content, section, service, contact, business, customer, message.
 - Frase del día: I updated the professional content of the Jonex Web project.
 - Traducción: Actualicé el contenido profesional del proyecto Jonex Web.
+
+## Día 4
+
+### Fecha
+24 de junio de 2026
+
+### Objetivo del día
+Revisar y registrar formalmente la mejora del formulario de contacto del proyecto Jonex Web.
+
+### Tareas realizadas
+- Revisé la estructura del formulario de contacto.
+- Verifiqué los campos nombre, correo electrónico, teléfono, servicio de interés y mensaje.
+- Agregué atributos autocomplete para mejorar la experiencia del usuario.
+- Agregué una longitud mínima al campo mensaje.
+- Revisé que los campos obligatorios funcionaran correctamente.
+- Probé el formulario con Live Server.
+- Organicé el código HTML para que quedara más claro y profesional.
+
+### Qué aprendí
+Aprendí que un formulario web debe ser claro, ordenado y fácil de usar. También aprendí que atributos como required, autocomplete y minlength ayudan a mejorar la experiencia del usuario y la calidad de los datos recibidos.
+
+### Dificultades encontradas
+La principal dificultad fue revisar cuidadosamente cada campo del formulario para asegurar que estuviera bien escrito y cumpliera una función clara.
+
+### Próxima acción
+Iniciar el diseño visual de la página usando CSS para mejorar la presentación de las secciones, el menú, los servicios y el formulario.
+
+### Commits realizados
+- Mejora formulario de contacto.
+
+### Inglés técnico
+- Palabras aprendidas: form, input, label, required, placeholder, textarea, button, autocomplete.
+- Frase del día: I improved the contact form of the Jonex Web project.
+- Traducción: Mejoré el formulario de contacto del proyecto Jonex Web.

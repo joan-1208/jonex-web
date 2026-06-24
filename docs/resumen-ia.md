@@ -1,0 +1,60 @@
+# Resumen de retome IA - Jonex Web
+
+## Posición actual
+
+Mes: 1
+Semana: 1
+Día completado: Día 3
+Día que voy a empezar: Día 4
+
+## Proyecto
+
+Nombre: Jonex Web
+Marca: Jonex Soluciones Integrales
+Objetivo: crear y publicar la página web inicial mientras refuerzo HTML, CSS, JavaScript, Git, GitHub, documentación e inglés técnico.
+
+## Estado actual del proyecto
+
+* HTML: tiene estructura semántica con header, nav, main, section, article, form y footer.
+* CSS: está conectado al HTML y tiene estilo inicial para el body con fuente Arial.
+* JavaScript: está conectado al HTML y tiene un console.log de prueba.
+* Git: repositorio local iniciado y usado para guardar avances.
+* Bitácora: tiene registrados el Día 1, Día 2 y Día 3.
+* README: debe corregirse porque actualmente se parece a la bitácora.
+
+## Último avance realizado
+
+Fecha: 22 de junio de 2026
+Trabajo realizado: revisión y mejora de los textos principales de la página Jonex Web.
+Archivos modificados: index.html, docs/bitacora.md y docs/resumen-retome-ia.md.
+Commit realizado: Actualiza contenido profesional.
+
+## Próximo objetivo
+
+Objetivo del siguiente día: revisar y registrar formalmente la mejora del formulario de contacto.
+Archivos a trabajar: index.html y docs/bitacora.md.
+Commit sugerido: Mejora formulario de contacto.
+
+## Instrucción para la IA
+
+Continúa desde esta posición sin repetir el empalme completo. Guíame paso a paso como principiante, revisa mi código antes de avanzar, ayúdame a actualizar la bitácora y recuérdame guardar cambios con Git.
+
+## Posición actual
+
+Mes: 1
+Semana: 1
+Día completado: Día 4
+Día que voy a empezar: Día 5
+
+## Último avance realizado
+
+Fecha: 24 de junio de 2026
+Trabajo realizado: revisión y mejora formal del formulario de contacto.
+Archivos modificados: index.html, docs/bitacora.md, docs/ingles-tecnico.md y docs/resumen-retome-ia.md.
+Commit realizado: Mejora formulario de contacto.
+
+## Próximo objetivo
+
+Objetivo del siguiente día: iniciar el diseño visual de la página usando CSS.
+Archivos a trabajar: css/styles.css, index.html y docs/bitacora.md.
+Commit sugerido: Inicia diseño visual con CSS.

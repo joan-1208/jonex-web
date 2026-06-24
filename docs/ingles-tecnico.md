@@ -39,3 +39,38 @@ Actualicé el contenido profesional del proyecto Jonex Web.
 - service
 - customer
 - update
+
+## Día 4
+
+### Tema
+
+Formulario de contacto.
+
+### Vocabulario
+
+* form = formulario
+* input = campo de entrada
+* label = etiqueta
+* required = obligatorio
+* placeholder = texto de ayuda
+* textarea = área de texto
+* button = botón
+* autocomplete = autocompletar
+* minlength = longitud mínima
+
+### Frase en inglés
+
+I improved the contact form of the Jonex Web project.
+
+### Traducción
+
+Mejoré el formulario de contacto del proyecto Jonex Web.
+
+### Palabras para repasar
+
+* form
+* input
+* label
+* required
+* autocomplete
+* minlength
