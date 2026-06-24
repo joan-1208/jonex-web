@@ -129,3 +129,51 @@ Iniciar el diseño visual de la página usando CSS para mejorar la presentación
 - Palabras aprendidas: form, input, label, required, placeholder, textarea, button, autocomplete.
 - Frase del día: I improved the contact form of the Jonex Web project.
 - Traducción: Mejoré el formulario de contacto del proyecto Jonex Web.
+
+## Día 5
+
+### Fecha
+24 de junio de 2026
+
+### Objetivo del día
+Iniciar el diseño visual de la página Jonex Web usando CSS.
+
+### Tareas realizadas
+- Apliqué estilos generales al sitio web de Jonex Soluciones Integrales.
+- Configuré `box-sizing: border-box` para controlar mejor el tamaño de los elementos.
+- Agregué color de fondo, color de texto, fuente principal y espaciado de líneas al `body`.
+- Diseñé el encabezado principal con fondo oscuro, texto blanco y contenido centrado.
+- Organicé el menú de navegación usando Flexbox.
+- Agregué separación entre los enlaces del menú con `gap`.
+- Centré el contenido principal de la página usando `max-width` y `margin: 0 auto`.
+- Diseñé la sección principal `hero` con fondo blanco, espaciado, bordes redondeados y texto centrado.
+- Apliqué estilos al botón principal de contacto.
+- Agregué efecto visual al botón usando `:hover` y `transition`.
+- Diseñé las secciones de contenido con fondo blanco, espaciado y bordes redondeados.
+- Mejoré la presentación visual de los servicios usando tarjetas con fondo claro y borde lateral azul.
+- Apliqué estilos al formulario de contacto.
+- Organicé el formulario en columna usando Flexbox.
+- Mejoré los campos del formulario con bordes, espaciado, tamaño de fuente y bordes redondeados.
+- Agregué estilos al botón de envío del formulario.
+- Agregué estilos al pie de página.
+- Probé los cambios con Live Server.
+- Revisé visualmente la página en el navegador.
+
+### Qué aprendí
+Aprendí que CSS sirve para controlar la apariencia visual de una página web. Entendí que HTML crea la estructura y CSS define cómo se ve esa estructura mediante selectores, propiedades y valores.
+
+También aprendí la diferencia entre `margin` y `padding`: `margin` crea espacio por fuera de un elemento, mientras que `padding` crea espacio por dentro. Además, comprendí que Flexbox ayuda a organizar elementos de forma flexible, como el menú de navegación y el formulario.
+
+### Dificultades encontradas
+La principal dificultad fue entender cómo cada selector CSS afecta una parte específica del HTML. También necesité repasar conceptos como clases, selectores, `margin`, `padding`, `border-radius`, `hover`, `max-width` y `display: flex`.
+
+### Próxima acción
+Revisar el diseño visual en diferentes tamaños de pantalla y comenzar ajustes básicos para que la página se vea mejor en dispositivos móviles.
+
+### Commits realizados
+- Inicia diseño visual con CSS.
+
+### Inglés técnico
+- Palabras aprendidas: style, color, background, margin, padding, border, button, layout, header, footer, section, form.
+- Frase del día: I started the visual design of the Jonex Web project.
+- Traducción: Inicié el diseño visual del proyecto Jonex Web.

@@ -74,3 +74,41 @@ Mejoré el formulario de contacto del proyecto Jonex Web.
 * required
 * autocomplete
 * minlength
+
+## Día 5
+
+### Tema
+Diseño visual con CSS.
+
+### Vocabulario
+- style = estilo
+- color = color
+- background = fondo
+- margin = margen
+- padding = espacio interno
+- border = borde
+- button = botón
+- layout = distribución visual
+- header = encabezado
+- footer = pie de página
+- section = sección
+- form = formulario
+- selector = selector
+- property = propiedad
+- value = valor
+
+### Frase en inglés
+I started the visual design of the Jonex Web project.
+
+### Traducción
+Inicié el diseño visual del proyecto Jonex Web.
+
+### Palabras para repasar
+- style
+- background
+- margin
+- padding
+- layout
+- selector
+- property
+- value

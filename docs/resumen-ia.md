@@ -58,3 +58,23 @@ Commit realizado: Mejora formulario de contacto.
 Objetivo del siguiente día: iniciar el diseño visual de la página usando CSS.
 Archivos a trabajar: css/styles.css, index.html y docs/bitacora.md.
 Commit sugerido: Inicia diseño visual con CSS.
+
+## Posición actual
+
+Mes: 1
+Semana: 1
+Día completado: Día 5
+Día que voy a empezar: Día 6
+
+## Último avance realizado
+
+Fecha: 24 de junio de 2026
+Trabajo realizado: inicio del diseño visual de la página Jonex Web usando CSS.
+Archivos modificados: css/styles.css, docs/bitacora.md, docs/ingles-tecnico.md y docs/resumen-retome-ia.md.
+Commit realizado: Inicia diseño visual con CSS.
+
+## Próximo objetivo
+
+Objetivo del siguiente día: revisar el diseño visual y comenzar ajustes responsive para dispositivos móviles.
+Archivos a trabajar: css/styles.css, index.html y docs/bitacora.md.
+Commit sugerido: Ajusta diseño responsive inicial.

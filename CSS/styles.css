@@ -1,3 +1,165 @@
+/*Estilos generales para el sitio web de Jonex Soluciones Integrales*/
+*{
+    box-sizing: border-box;
+}
+
 body {
+    margin: 0;
     font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+    line-height: 1.6;
+}
+
+/*Encabezado del sitio web*/
+header {
+    background-color: #0f172a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 15px 0;
+}
+
+/*Menú de navegación*/
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/*contenedor principal*/
+main {
+    padding: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/*Seccion principal*/
+.hero {
+    background-color: white;
+    padding: 40px 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    border-radius: 10px;
+
+}
+.hero h2 {
+    color: #0f172a;
+    font-size: 32px;
+    margin-bottom: 0;
+    margin-top: 15px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 0 auto 25px auto;
+}
+
+/*boton principal*/
+.boton-principal {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.boton-principal:hover {
+    background-color: #1d4ed8;
+}
+
+/*Seccion */
+.seccion {
+    background-color: white;
+    padding: 30px 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.seccion h2 {
+    color: #0f172a;
+    margin-top: 0;
+}
+
+/*Servicios*/
+.servicio {
+    background-color: #f8fafc;
+    padding: 20px;
+    margin-top: 15px;
+    border-left: 5px solid #2563eb;
+    border-radius: 8px;
+}
+
+.servicio h3 {
+    margin-top: 0;
+    color: #1e3a8a;
+}
+
+/*Formulario */
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 600px;
+}
+
+.formulario-contacto label {
+    font-weight: bold;
+    color: #0f172a;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea,
+.formulario-contacto select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.formulario-contacto textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.formulario-contacto button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.formulario-contacto button:hover {
+    background-color: #1d4ed8;
+}
+
+/*Pie de página*/
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 15px 20px;
+    margin-top: 20px;
 }
