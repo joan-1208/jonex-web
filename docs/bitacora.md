@@ -199,3 +199,39 @@ Aprendí que una media query permite aplicar estilos diferentes según el tamañ
 
 Pendiente:
 Revisar con más detalle el diseño responsive en diferentes tamaños de pantalla y continuar mejorando la apariencia visual del sitio.
+
+## Día 7
+
+### Fecha
+
+26 de junio de 2026
+
+### Objetivo del día
+
+Comprender el funcionamiento de Flexbox aplicándolo a la sección de servicios de Jonex Web para crear un diseño adaptable sin utilizar CSS Grid.
+
+### Tareas realizadas
+
+- Creé el contenedor `.contenedor-servicios` utilizando `display: flex`.
+- Agregué `gap` para separar las tarjetas de servicios.
+- Utilicé `flex-wrap` para permitir que las tarjetas pasen automáticamente a otra fila cuando no haya suficiente espacio.
+- Configuré cada tarjeta con `flex: 1` para repartir el espacio disponible.
+- Definí `min-width: 250px` para establecer un ancho mínimo de las tarjetas.
+- Realicé pruebas cambiando temporalmente el valor de `min-width` para observar cómo Flexbox adapta el diseño en diferentes tamaños de pantalla.
+- Comparé el funcionamiento de Flexbox con CSS Grid para comprender cuándo conviene utilizar cada uno.
+
+### Qué aprendí
+
+Aprendí que Flexbox organiza los elementos en una dimensión y que el contenedor controla el comportamiento de sus elementos hijos. También comprendí cómo trabajan juntas las propiedades `display: flex`, `gap`, `flex-wrap`, `flex: 1` y `min-width` para crear un diseño responsive sin necesidad de escribir media queries para esta sección.
+
+### Dificultades encontradas
+
+Al principio me generó dudas la diferencia entre Flexbox y CSS Grid, especialmente porque Visual Studio Code sugería una solución utilizando Grid. Después de analizar ambas opciones entendí que Flexbox es la mejor elección para esta etapa de aprendizaje y que ambos sistemas tienen propósitos diferentes.
+
+### Próxima acción
+
+Aplicar Flexbox en otras partes del proyecto y continuar mejorando el diseño responsive de Jonex Web antes de comenzar el estudio de CSS Grid.
+
+### Commits realizados
+
+- Implementa Flexbox en sección de servicios.

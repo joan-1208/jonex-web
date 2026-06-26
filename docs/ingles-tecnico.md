@@ -121,3 +121,38 @@ Inicié el diseño visual del proyecto Jonex Web.
 - Screen width: ancho de pantalla.
 - Breakpoint: punto donde el diseño cambia para adaptarse a otro tamaño de pantalla.
 - Flex direction: dirección en la que se organizan los elementos flexibles.
+
+## Día 7 - Inglés técnico
+
+### Tema
+
+Flexbox para el diseño responsive.
+
+### Vocabulario
+
+- flex container = contenedor flex
+- flex item = elemento flex
+- flex-wrap = ajustar elementos a otra línea
+- gap = espacio entre elementos
+- minimum width = ancho mínimo
+- responsive layout = diseño adaptable
+- row = fila
+- column = columna
+- available space = espacio disponible
+- wrap = pasar a la siguiente línea
+
+### Frase en inglés
+
+I organized the service section using Flexbox to create a responsive layout.
+
+### Traducción
+
+Organicé la sección de servicios utilizando Flexbox para crear un diseño adaptable.
+
+### Palabras para repasar
+
+- flex container
+- flex item
+- gap
+- minimum width
+- responsive layout
