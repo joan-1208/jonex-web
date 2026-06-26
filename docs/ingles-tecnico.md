@@ -112,3 +112,12 @@ Inicié el diseño visual del proyecto Jonex Web.
 - selector
 - property
 - value
+
+## Día 6 - Inglés técnico
+
+- Responsive design: diseño adaptable a diferentes tamaños de pantalla.
+- Media query: regla de CSS que permite aplicar estilos según condiciones como el ancho de pantalla.
+- Mobile: dispositivo móvil o celular.
+- Screen width: ancho de pantalla.
+- Breakpoint: punto donde el diseño cambia para adaptarse a otro tamaño de pantalla.
+- Flex direction: dirección en la que se organizan los elementos flexibles.

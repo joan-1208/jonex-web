@@ -177,3 +177,25 @@ Revisar el diseño visual en diferentes tamaños de pantalla y comenzar ajustes 
 - Palabras aprendidas: style, color, background, margin, padding, border, button, layout, header, footer, section, form.
 - Frase del día: I started the visual design of the Jonex Web project.
 - Traducción: Inicié el diseño visual del proyecto Jonex Web.
+
+## Día 6 - Ajustes responsive iniciales
+
+Fecha: 25 de junio de 2026
+
+Objetivo del día:
+Realizar ajustes responsive iniciales para que la página Jonex Web se vea mejor en dispositivos móviles.
+
+Actividades realizadas:
+- Revisé que el archivo index.html tuviera la etiqueta meta viewport.
+- Agregué una media query en css/styles.css para pantallas de máximo 600px.
+- Ajusté el tamaño del título principal en celular.
+- Organicé el menú de navegación en columna para pantallas pequeñas.
+- Reduje espacios internos en header, main, hero, secciones y tarjetas de servicios.
+- Ajusté el botón principal para que ocupe todo el ancho disponible en celular.
+- Verifiqué que el formulario de contacto se adapte al ancho de la pantalla.
+
+Aprendizaje del día:
+Aprendí que una media query permite aplicar estilos diferentes según el tamaño de la pantalla. También reforcé el uso de flex-direction, width, padding, font-size y max-width para mejorar la visualización en celulares.
+
+Pendiente:
+Revisar con más detalle el diseño responsive en diferentes tamaños de pantalla y continuar mejorando la apariencia visual del sitio.

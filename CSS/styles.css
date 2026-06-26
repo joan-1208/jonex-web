@@ -163,3 +163,53 @@ footer {
     padding: 15px 20px;
     margin-top: 20px;
 }
+
+/* Ajustes responsive para celulares */
+@media (max-width: 600px) {
+
+    header {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .hero {
+        padding: 30px 15px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .seccion {
+        padding: 25px 15px;
+    }
+
+    .servicio {
+        padding: 15px;
+    }
+
+    .boton-principal {
+        width: 100%;
+        text-align: center;
+    }
+
+    .formulario-contacto {
+        max-width: 100%;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+}
