@@ -78,3 +78,42 @@ Commit realizado: Inicia diseño visual con CSS.
 Objetivo del siguiente día: revisar el diseño visual y comenzar ajustes responsive para dispositivos móviles.
 Archivos a trabajar: css/styles.css, index.html y docs/bitacora.md.
 Commit sugerido: Ajusta diseño responsive inicial.
+
+
+## Posición actual
+
+Mes: 1
+Semana: 1
+Día completado: Día 7
+Día que voy a empezar: Día 8
+
+## Último avance realizado
+
+Fecha: 26 de junio de 2026
+
+Trabajo realizado:
+Se implementó Flexbox en la sección de servicios para crear un diseño adaptable. Se estudió el funcionamiento de `display: flex`, `gap`, `flex-wrap`, `flex: 1` y `min-width`, realizando pruebas para comprender cómo cambia la distribución de las tarjetas según el ancho de la pantalla.
+
+Archivos modificados:
+- css/styles.css
+- docs/bitacora.md
+- docs/ingles-tecnico.md
+- docs/resumen-retome-ia.md
+- docs/01-estado-actual.md
+
+Commit realizado:
+Implementa Flexbox en sección de servicios.
+
+## Próximo objetivo
+
+Objetivo del siguiente día:
+Continuar mejorando el diseño responsive de Jonex Web aplicando Flexbox en otras secciones y reforzando los conceptos antes de comenzar CSS Grid.
+
+Archivos a trabajar:
+- css/styles.css
+- index.html
+- docs/bitacora.md
+- docs/ingles-tecnico.md
+
+Commit sugerido:
+Mejora diseño responsive con Flexbox.
