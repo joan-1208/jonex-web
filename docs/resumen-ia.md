@@ -117,3 +117,31 @@ Archivos a trabajar:
 
 Commit sugerido:
 Mejora diseño responsive con Flexbox.
+
+
+## Posición actual
+
+Mes: 1
+Semana: 2
+Día completado: Día 8
+Día que voy a empezar: Día 9
+
+## Último avance realizado
+
+Fecha: 27 de junio de 2026
+
+Trabajo realizado:
+
+Se mejoró el diseño visual de Jonex Web utilizando propiedades avanzadas de CSS. Se aplicaron efectos de sombra (`box-shadow`), esquinas redondeadas (`border-radius`), animaciones (`transition`), transformaciones (`transform`) y pseudoestados (`:hover` y `:focus`) para mejorar la experiencia del usuario.
+
+Archivos modificados:
+
+- css/styles.css
+- docs/bitacora.md
+- docs/ingles-tecnico.md
+- docs/resumen-retome-ia.md
+
+Commit realizado:
+
+Mejora diseño visual con efectos CSS.
+

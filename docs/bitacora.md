@@ -235,3 +235,33 @@ Aplicar Flexbox en otras partes del proyecto y continuar mejorando el diseño re
 ### Commits realizados
 
 - Implementa Flexbox en sección de servicios.
+
+# Día 8 – Mejoras visuales con CSS
+
+## Objetivo
+
+Mejorar la apariencia del sitio web aplicando efectos visuales modernos con CSS.
+
+## Actividades realizadas
+
+- Se mejoró el diseño de las tarjetas de servicios.
+- Se aplicó `box-shadow` para dar profundidad a las tarjetas y secciones.
+- Se reforzó el uso de `border-radius` para suavizar las esquinas.
+- Se implementó `transition` para crear animaciones suaves.
+- Se utilizó `transform: translateY()` para elevar las tarjetas al pasar el cursor.
+- Se aplicó el pseudoestado `:hover` en las tarjetas.
+- Se mejoró la experiencia del formulario utilizando `:focus`.
+- Se personalizó el borde y la sombra de los campos del formulario al recibir el foco.
+
+## Aprendizajes
+
+Hoy comprendí la diferencia entre:
+
+- `border-radius`: redondea las esquinas.
+- `box-shadow`: agrega profundidad mediante una sombra.
+- `transform`: mueve un elemento sin modificar su posición original en el documento.
+- `transition`: hace que los cambios sean suaves.
+- `:hover`: aplica estilos cuando el cursor pasa sobre un elemento.
+- `:focus`: aplica estilos cuando un campo está seleccionado.
+
+También comprendí cómo estas propiedades son utilizadas en interfaces profesionales para mejorar la experiencia del usuario.

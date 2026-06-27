@@ -156,3 +156,39 @@ Organicé la sección de servicios utilizando Flexbox para crear un diseño adap
 - gap
 - minimum width
 - responsive layout
+
+## Día 8
+
+### Tema
+
+Efectos visuales y experiencia del usuario con CSS.
+
+### Vocabulario
+
+- hover = pasar el cursor
+- focus = foco o selección
+- shadow = sombra
+- rounded corners = esquinas redondeadas
+- animation = animación
+- transition = transición
+- transform = transformación
+- user experience (UX) = experiencia del usuario
+- card = tarjeta
+- elevation = elevación
+
+### Frase en inglés
+
+I improved the user interface by adding hover effects and focus styles.
+
+### Traducción
+
+Mejoré la interfaz de usuario agregando efectos al pasar el cursor y estilos para los campos seleccionados.
+
+### Palabras para repasar
+
+- hover
+- focus
+- shadow
+- transition
+- transform
+- user experience

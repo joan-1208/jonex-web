@@ -91,6 +91,8 @@ main {
     padding: 30px 20px;
     margin-bottom: 20px;
     border-radius: 10px;
+
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
 }
 
 .seccion h2 {
@@ -117,6 +119,18 @@ main {
     flex: 1;
     min-width: 250px;
 
+    /*Otra propiedad para mejorar la apariencia */
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+/*Efecto hover al pasar el cursor sobre las tarjetas de los servicios */
+.servicio:hover {
+        /*background-color: yellow;*/
+        transform: translateY(-5px);
+        box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
 }
 
 .servicio h3 {
@@ -140,11 +154,24 @@ main {
 .formulario-contacto input,
 .formulario-contacto textarea,
 .formulario-contacto select {
+    
+    /*outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);*/
+  
     padding: 12px;
     border: 1px solid #cbd5e1;
     border-radius: 8px;
     font-family: Arial, sans-serif;
     font-size: 16px;
+}
+
+.formulario-contacto input:focus,
+.formulario-contacto textarea:focus,
+.formulario-contacto select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 6px rgba(37, 99, 235, 0.3);
 }
 
 .formulario-contacto textarea {
