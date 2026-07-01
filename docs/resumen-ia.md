@@ -145,3 +145,45 @@ Commit realizado:
 
 Mejora diseño visual con efectos CSS.
 
+## Posición actual
+
+Mes: 1
+Semana: 2
+Día completado: Día 9
+Día que voy a empezar: Día 10
+
+## Último avance realizado
+
+Fecha: 30 de junio de 2026
+
+Trabajo realizado:
+
+Se estudiaron los fundamentos de CSS Grid y se comparó con Flexbox para analizar su aplicación en el proyecto Jonex Web. Después del análisis se decidió mantener Flexbox, ya que la estructura actual del sitio no requiere un diseño en dos dimensiones. Además, se reorganizó el documento `docs/apuntes/css.md`, convirtiéndolo en un manual de estudio para documentar los conceptos aprendidos de CSS.
+
+Archivos modificados:
+
+- docs/apuntes/css.md
+- docs/bitacora.md
+- docs/ingles-tecnico.md
+- docs/resumen-retome-ia.md
+
+Commit realizado:
+
+Documenta CSS Grid y reorganiza apuntes CSS.
+
+## Próximo objetivo
+
+Objetivo del siguiente día:
+
+Continuar mejorando la experiencia visual de Jonex Web mediante pequeños ajustes de diseño y reforzar las buenas prácticas de CSS aplicadas al proyecto.
+
+Archivos a trabajar:
+
+- css/styles.css
+- index.html
+- docs/bitacora.md
+- docs/ingles-tecnico.md
+
+Commit sugerido:
+
+Mejora experiencia visual de Jonex Web.

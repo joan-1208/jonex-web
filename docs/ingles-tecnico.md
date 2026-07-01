@@ -192,3 +192,37 @@ Mejoré la interfaz de usuario agregando efectos al pasar el cursor y estilos pa
 - transition
 - transform
 - user experience
+
+## Día 9
+
+### Tema
+
+CSS Grid y criterio para elegir entre Flexbox y Grid.
+
+### Vocabulario
+
+- grid = cuadrícula
+- grid container = contenedor Grid
+- grid item = elemento Grid
+- row = fila
+- column = columna
+- fraction (fr) = fracción
+- two-dimensional = bidimensional
+- layout = distribución
+- dashboard = panel de control
+
+### Frase en inglés
+
+I studied CSS Grid and learned when to use it instead of Flexbox.
+
+### Traducción
+
+Estudié CSS Grid y aprendí cuándo utilizarlo en lugar de Flexbox.
+
+### Palabras para repasar
+
+- grid
+- row
+- column
+- layout
+- dashboard

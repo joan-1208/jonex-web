@@ -265,3 +265,35 @@ Hoy comprendí la diferencia entre:
 - `:focus`: aplica estilos cuando un campo está seleccionado.
 
 También comprendí cómo estas propiedades son utilizadas en interfaces profesionales para mejorar la experiencia del usuario.
+
+## Día 9
+
+**Fecha:** 30 de junio de 2026
+
+### Objetivo
+
+Estudiar CSS Grid y analizar si era necesario implementarlo en Jonex Web.
+
+### Trabajo realizado
+
+- Estudié los fundamentos de CSS Grid.
+- Comprendí las diferencias entre Flexbox y CSS Grid.
+- Analicé la estructura actual de Jonex Web para decidir si era conveniente utilizar Grid.
+- Se concluyó que Flexbox continúa siendo la mejor opción para el proyecto en esta etapa.
+- Se reorganizó el documento `docs/apuntes/css.md` para convertirlo en un manual de estudio de CSS.
+
+### Qué aprendí
+
+Aprendí que CSS Grid es una herramienta diseñada para trabajar con filas y columnas, mientras que Flexbox organiza elementos en una sola dimensión. También comprendí que un desarrollador debe seleccionar la tecnología adecuada según las necesidades del proyecto y no utilizar una herramienta únicamente porque la conoce.
+
+### Dificultades
+
+Al principio pensé que debía implementar CSS Grid porque era el siguiente tema de estudio. Después del análisis entendí que no siempre es necesario aplicar inmediatamente una tecnología nueva.
+
+### Próximo paso
+
+Continuar mejorando la experiencia visual de Jonex Web y seguir fortaleciendo los conocimientos de CSS antes de comenzar con JavaScript.
+
+### Commit realizado
+
+Documenta CSS Grid y reorganiza apuntes CSS.
